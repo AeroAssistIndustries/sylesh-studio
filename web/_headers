@@ -6,3 +6,6 @@
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 /logo/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+# The free Cloudflare address stays out of search results; only syleshstudio.com is meant to be found
+https://sylesh-studio.sarvesh-bb0.workers.dev/*
+  X-Robots-Tag: noindex

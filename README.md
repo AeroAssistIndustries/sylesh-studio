@@ -13,7 +13,9 @@ Website for Shailesh (Sylesh) Joshi: paintings and prints, murals, homes and int
 
 ## Building and publishing
 
-`node tools/build.mjs` writes the public site to `dist/`: it swaps in the real address and search tags, adds the sitemap, and stops if a picture is missing. Cloudflare runs it on each push, then `npx wrangler deploy` with the settings in `wrangler.jsonc`.
+`node tools/build.mjs` writes the public site to `dist/`: it swaps in the real address and search tags, adds the sitemap, and stops if a picture is missing. Cloudflare runs it on each push to the `launch` branch, then `npx wrangler deploy` with the settings in `wrangler.jsonc`.
+
+`main` is the staging copy at https://aeroassistindustries.github.io/sylesh-studio/. Review a change there first, then merge it into `launch` to publish it.
 
 The contact form needs one secret on the Cloudflare Worker, `CONTACT_TO`, the inbox that receives messages. The address is kept out of this repository on purpose.
 
