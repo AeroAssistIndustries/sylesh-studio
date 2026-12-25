@@ -1,0 +1,25 @@
+# Addresses from the previous site, so old links and search results land on the matching section
+/about-me /#about 301
+/about-me/ /#about 301
+/bio /#about 301
+/bio/ /#about 301
+/work /#art 301
+/work/ /#art 301
+/contact /#contact 301
+/contact/ /#contact 301
+/new-series /#recent 301
+/new-series/ /#recent 301
+/mahatma-gandhi /#gandhi 301
+/mahatma-gandhi/ /#gandhi 301
+/commissioned-work /#commissioned 301
+/commissioned-work/ /#commissioned 301
+/prize-winning /#awards 301
+/prize-winning/ /#awards 301
+/watercolor /#watercolor 301
+/watercolor/ /#watercolor 301
+/expressions /#early 301
+/expressions/ /#early 301
+/experimental /#experimental 301
+/experimental/ /#experimental 301
+/interior-work /#homes 301
+/interior-work/ /#homes 301
