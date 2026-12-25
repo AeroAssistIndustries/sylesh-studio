@@ -59,7 +59,11 @@ async function contact(request, env) {
 
 export default {
   async fetch(request, env) {
-    const { pathname } = new URL(request.url);
+    const url = new URL(request.url), { pathname } = url;
+    /* one public address: www and plain http both lead to https://syleshstudio.com */
+    if (request.method === 'GET' && /(^|\.)syleshstudio\.com$/.test(url.hostname) && (url.hostname !== 'syleshstudio.com' || url.protocol === 'http:')) {
+      return Response.redirect(`https://syleshstudio.com${pathname}${url.search}`, 301);
+    }
     if (pathname === '/api/contact') return contact(request, env);
     if (pathname.startsWith('/api/')) return reply(404, { ok: false, error: 'not found' });
     return env.ASSETS.fetch(request);
